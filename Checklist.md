@@ -1,3 +1,3 @@
-(archive/lates.html correct)
-idp.data up-to-date
-SDS mounted
+1. (archive/lates.html correct)
+1. idp.data up-to-date
+1. SDS mounted
