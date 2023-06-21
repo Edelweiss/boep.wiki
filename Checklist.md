@@ -1,3 +1,25 @@
+# Aktuelle BOEP erstellen
 1. (archive/latest.html correct)
 1. idp.data up-to-date
 1. SDS mounted
+
+# Einen früheren Lauf simulieren
+
+Zu einem früheren Stand zurückkehren mit dem start-boep-Befehl eine komplette Liste erstellen lassen, die dann als Vergleichdatei latest.html für den 
+
+```
+cd ~/projects/xWalk/data/idp.data/papyri/master_readonly
+git checkout "`git rev-list master  -n 1 --first-parent --before=2022-11-02;2D;2D`"
+
+
+cd ~/projects/boep
+java -Xms1G -Xmx2G net.sf.saxon.Transform -o:ListeDerKorrekturen_komplett.html -it:BOEP -xsl:start-boep.xsl apparatus-style=ddbdp leiden-style=ddbdp
+cp ListeDerKorrekturen_komplett.html archive/latest.html
+
+cd ~/projects/xWalk/data/idp.data/papyri/master_readonly
+git checkout master
+
+cd ~/projects/boep
+./scan
+
+```
