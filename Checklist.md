@@ -1,5 +1,5 @@
 # Aktuelle BOEP erstellen
-1. (archive/latest.html correct)
+- (archive/latest.html correct)
 Wurde die Komplett-Liste vom letzen Lauf abschließend als Vergleichsdatei für spätere Läufe im Ordner archive unter latest.html abgelegt? Falls nicht:
 ```
 cd ~/projects/boep
