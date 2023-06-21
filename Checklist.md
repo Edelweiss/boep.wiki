@@ -1,5 +1,11 @@
 # Aktuelle BOEP erstellen
 1. (archive/latest.html correct)
+Wurde die Komplett-Liste vom letzen Lauf abschließend als Vergleichsdatei für spätere Läufe im Ordner archive unter latest.html abgelegt? Falls nicht:
+```
+cd ~/projects/boep
+cp ListeDerKorrekturen_komplett.html archive/latest.html
+cp ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
+```
 1. idp.data up-to-date
 1. SDS mounted
 
