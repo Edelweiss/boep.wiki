@@ -6,9 +6,20 @@ cd ~/projects/boep
 cp ListeDerKorrekturen_komplett.html archive/latest.html
 cp ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
 ```
-1. idp.data up-to-date
-1. SDS mounted
-
+- idp.data up-to-date
+```
+update_git_repositories
+```
+- SDS mounted
+```
+ll /Volumes/sd18K003/www/
+```
+- neue BOEP erstellen
+```
+cd ~/projects/boep
+./scan
+./scan_dclp
+```
 # Einen früheren Lauf simulieren
 
 Zu einem früheren Stand zurückkehren mit dem start-boep-Befehl eine komplette Liste erstellen lassen, die dann als Vergleichdatei latest.html für den 
