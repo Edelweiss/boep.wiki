@@ -1,11 +1,11 @@
-# Bulletin of Online Emendations to Papyri (BOEP)
+Bulletin of Online Emendations to Papyri (BOEP)
 
 https://papy.zaw.uni-heidelberg.de/boep/
 http://archiv.ub.uni-heidelberg.de/propylaeumdok/view/collections/c-19.type.html
 
-## Setup
+# Setup
 
-### The folders
+## The folders
 
 *  archive (recent boeps as well as the latest boep)
   * lastest.html 
@@ -13,7 +13,7 @@ http://archiv.ub.uni-heidelberg.de/propylaeumdok/view/collections/c-19.type.html
 *  idp.data (soft link to a copy of the idp.data repository, https://github.com/papyri/idp.data), keep it up-to-date
 *  web (soft link to a web server folder with http access, e.g. Papy SDS project browsable under https://papy.zaw.uni-heidelberg.de/boep/) 
 
-### The xslt files
+## The xslt files
 
 * htm-tpl-apparatus.xsl (copy of epidoc/htm-tpl-apparatus.xsl, unaltered, just to make sure that it includes the local version of tpl-apparatus.xsl)
 * helper.xsl
@@ -21,19 +21,19 @@ http://archiv.ub.uni-heidelberg.de/propylaeumdok/view/collections/c-19.type.html
 * start-boep.xsl (xslt script that collects all emendations from DDB, orginally copied from epidoc start-edition.xsl)
 * tpl-apparatus.xsl (modified version of epidoc/tpl-apparatus.xsl) 
 
-### The html output files
+## The html output files
 
 * ListeDerKorrekturen_komplett.html (becomes archive/latest.html)
 * ListeDerKorrekturen.html (the actual boep result file of the current run)
 
-### Helpful scripts
+## Helpful scripts
 
 * scan (to be called directly from the folder where it resides) 
   * calls BOEP template in xslt script star-boep.xsl to collect all emendations
   * calls xslt script select.xsl 
   * copies results (komplett and selected) to archive folder
 
-## Workflow
+# Workflow
 
 On L’s MacMini…
 
