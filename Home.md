@@ -36,6 +36,8 @@ http://archiv.ub.uni-heidelberg.de/propylaeumdok/view/collections/c-19.type.html
 
 # Workflow
 
+You might want to check the [checklist](Checklist) first
+
 On L’s MacMini…
 
 …update the git repositories the `idp.data` softlink points to or set them to a desired commit version
