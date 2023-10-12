@@ -4,6 +4,7 @@ Wurde die Komplett-Liste vom letzen Lauf abschließend als Vergleichsdatei für 
 ```
 cd ~/projects/boep
 vimdiff ListeDerKorrekturen_komplett.html archive/latest.html
+vimdiff ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
 cp ListeDerKorrekturen_komplett.html archive/latest.html
 cp ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
 ```
