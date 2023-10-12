@@ -3,8 +3,10 @@
 Wurde die Komplett-Liste vom letzen Lauf abschließend als Vergleichsdatei für spätere Läufe im Ordner archive unter latest.html abgelegt? Falls nicht:
 ```
 cd ~/projects/boep
+
 vimdiff ListeDerKorrekturen_komplett.html archive/latest.html
 vimdiff ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
+
 cp ListeDerKorrekturen_komplett.html archive/latest.html
 cp ListeDerKorrekturen_komplett_dclp.html archive_dclp/latest.html
 ```
